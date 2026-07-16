@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        @keyframes error {
+            0% {
+                rotate: 0deg;
+                background-color: aqua;
+                left: 0px;
+                top: 0px;
+                border-radius: 0;
+            }
+            50% {
+                 border-radius: 100%;
+            }
+            100%{
+                rotate: 360deg;
+                background-color: blue;
+                left: 300px;
+                top: 100px;
+                border-radius: 0;
+            }
+        }
+
+        .animated{
+            border: 1px solid green;
+            width: 30px;
+            height: 30px;
+            animation-name: error;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            position: relative;
+            animation-delay: 1s;
+        }
+        .animation2{
+            animation-timing-function: ease-in;
+        }
+        .animation3{
+            animation-timing-function: ease-out;
+        }
+        @keyframes error2 {
+            0% {
+            rotate: 0deg;
+            background-color: darkcyan;
+            left: 0;
+            bottom: 0;
+            border-radius: 0;
+            }
+            50% {
+            border-radius: 100;
+            }
+            100% {
+                rotate: 360deg;
+                background-color: rgb(13, 198, 245);
+                left: 300px;
+                bottom: 50px;
+                border-radius: 0;
+            }
+        }
+        .animated{
+            border: 1px solid green;
+            width: 30px;
+            height: 30px;
+            animation-name: error;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            position: relative;
+            animation-delay: 1s;
+        }
+        .animation2{
+            animation-timing-function: ease-in;
+        }
+        .animation3{
+            animation-timing-function: ease-out;
+        }
+            
+            .t{
+            animation-name: error2;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+            width: 25px;
+            height: 25px;
+            }
+            .i{
+            border: 1px solid green;
+            width: 30px;
+            height: 30px;
+            animation-name: error2;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            position: relative;
+            animation-delay: 0s;
+            }
+            .l{
+            animation-name: error2;
+            animation-delay: 0s;
+            animation-duration: 2s;
+            position: relative;
+            animation-iteration-count: infinite;
+            border: 1px dotted red;
+            width: 35px;
+            height: 35px;
+            }
+            .e{
+            animation-name: error2;
+            animation-duration: 1s;
+            width: 10px;
+            height: 20px;
+            animation-iteration-count: infinite;
+            position: relative;
+            }
+            .k{
+            animation-name: error2;
+            animation-duration: 1s;
+            width: 10px;
+            height: 20px;
+            animation-iteration-count: infinite;
+            position: relative;
+            }
+    </style>
+</head>
+<body>
+    <div class="animated"></div>
+    <div class="animation2"></div>
+    <div class="animation3"></div>
+    <h1 class="t">T</h1>
+    <h2 class="i">I</h2>
+    <h3 class="l">L</h3>
+    <h4 class="e">E</h4>
+    <h5 class="k">K</h5>
+</body>
+</html>

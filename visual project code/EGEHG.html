@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+
+        div {
+            border: 1px solid rgb(9, 13, 253);
+            text-align: center;
+        }
+
+        .menu div:hover {
+            background-color: rgb(65, 153, 177);
+        }
+
+        .menu {
+            background-color: rgb(12, 213, 224);
+            border: 1px solid rgb(128, 0, 255);
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .go,
+        .exit,
+        .game {
+            height: 100vh;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="menu">
+        <div><a href="#1">go</a></div>
+        <div><a href="#2">exit</a></div>
+        <div><a href="#3">game</a></div>
+    </div>
+    <div class="go" id="1">
+        <h1>go</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odio, non, ipsa obcaecati, sequi voluptates iste
+         officia nam necessitatibus autem accusantium ab aperiam earum quis illum. Temporibus omnis voluptatibus amet
+            neque?</p>
+    </div>
+    <div class="exit" id="2">
+        <h1>exit</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum ea rem id nostrum enim tenetur doloremque
+         quidem quibusdam velit adipisci, similique libero eum, delectus cupiditate fugiat cum, dolores esse modi.
+        </p>
+    </div>
+    <div class="game" id="3">
+        <h1>game</h1>
+        <p>gameLorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum iusto, accusamus 
+        repellendus quibusdam est quam ad impedit iure pariatur dolorem minima numquam sequi ipsum nihil cumque, in tempora fuga assumenda?
+        </p>
+</body>
+
+</html> 

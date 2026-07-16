@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let start = 0
+        function add() {
+            let value= document.getElementById("number").value
+            start = start + Number(value)
+            document.getElementById("counter").innerText = start
+        }
+        function subtract() {
+            let value=document.getElementById("number").value
+            start = start - Number(value)
+            document.getElementById("counter").innerText = start
+        }
+        function multiply() {
+            let value=document.getElementById("number").value
+            start = start * Number(value)
+            // asterisk = *
+            document.getElementById("counter").innerText = start
+        }
+        function divide(){
+            let value=document.getElementById("number").value
+            start = start / Number(value)
+            document.getElementById("counter").innerText = start
+        }
+    </script>
+</head>
+
+<body>
+    <h1 id="counter">0</h1>
+    <button onclick="add()">+</button>
+    <button onclick="subtract()">-</button>
+    <button onclick="multiply()">x</button>
+    <button onclick="divide()">/</button>
+    <input type="number" name="number" id="number" value="0">
+</body>
+
+</html>

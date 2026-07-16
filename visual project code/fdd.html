@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        @keyframes my-animation {
+            0% {
+                rotate: 0deg;
+                background-color: rgb(82, 49, 251);
+                left: 0;
+                top: 0;
+                border-radius: 0;
+            }
+
+            50% {
+                border-radius: 100%;
+            }
+
+            100% {
+                rotate: 360deg;
+                background-color: rgb(89, 251, 211);
+                left: 300px;
+                top: 300px;
+                border-radius: 0;
+            }
+        }
+
+        .animated {
+            animation-name: my-animation;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-delay: 2s;    
+            border: 1px solid rgb(48, 7, 145);
+            height: 30px;
+            width: 30px;
+            position: relative;
+        }
+
+        .animated.two {
+            animation-timing-function: ease-in;
+        }
+
+        .animated.three {
+            animation-timing-function: ease-out;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="animated"></div>
+    <div class="animated two"></div>
+    <div class="animated three"></div>
+</body>
+
+</html>

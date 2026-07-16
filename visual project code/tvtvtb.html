@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            font-family: arial,sans-serif;
+            padding-top: 50px;
+            background-color: rgb(255, 255, 255);
+        }
+        img{
+            width: 500px;
+            height: 350px;
+            border:8px solid white;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+        button{
+            display: block;
+            margin: 20px auto;
+            padding: 15px 40px;
+            font-size: 20px;
+            cursor: pointer;
+            background-color: #ff9800;
+            border: none;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>my tv</h1>
+    <img id="tv" src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=500"alt="UNAVAILABLE">
+    <button onclick="nextTmage()">NEXT</button>
+    <script>
+        let pictures = [
+            "https://images.unplash.com/photo-1502680390469-be75c86b636f?w=500",//0
+            "https://images.unplash.com/photo-1444464666168-49b626426094?w=500",//1
+            "https://images.unplash.com/photo-1472214103451-9374bd1c798e?w=500",//2
+            "https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=500",//3
+            "https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?w=500",//4
+        ]
+        let count = 0;
+        function nextTmage(){
+            count = (count + 1) % pictures.length;
+            document.getElementById("tv").src = pictures[count]
+        }
+    </script>
+</body>
+</html>
